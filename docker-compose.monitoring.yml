@@ -1,5 +1,19 @@
 services:
-
+  # --- Containers management ---
+  dozzle:
+    image: amir20/dozzle:latest
+    container_name: dozzle-main
+    restart: unless-stopped
+    ports:
+      - "8080:8080"
+    volumes:
+      - /var/run/docker.sock:/var/run/docker.sock
+    environment:
+      - TZ=Asia/Jerusalem
+      # Connect to both agents by container name (same Docker network)
+      - DOZZLE_REMOTE_AGENT=dozzle-agent-it:7007|IT Environment,dozzle-agent-app:7008|App Environment
+    networks:
+      - dozzle-net
   # --- Redis GUI ---
   redisinsight:
     image: redis/redisinsight:latest
@@ -20,16 +34,46 @@ services:
     ports:
       - "8081:8081"
     environment:
-      # IT Environment MongoDB
-      - ME_CONFIG_MONGODB_URL=mongodb://admin:secret@it-mongodb:27017/
-      - ME_CONFIG_MONGODB_ADMINUSERNAME=admin
-      - ME_CONFIG_MONGODB_ADMINPASSWORD=secret
+      - ME_CONFIG_MONGODB_URL=mongodb://${MONGO_ROOT_USERNAME}:${MONGO_ROOT_PASSWORD}@it-mongodb:27017/
+      - ME_CONFIG_MONGODB_ADMINUSERNAME=${MONGO_ROOT_USERNAME}
+      - ME_CONFIG_MONGODB_ADMINPASSWORD=${MONGO_ROOT_PASSWORD}
       - ME_CONFIG_BASICAUTH=false
+    networks:
+      - dozzle-net
+  # --- Dockhand - Docker Management UI ---
+  dockhand:
+    image: fnsys/dockhand:latest
+    container_name: monitoring-dockhand
+    restart: unless-stopped
+    ports:
+      - "3002:3000"
+    environment:
+      - TZ=${TZ}
+      - ENCRYPTION_KEY=${DOCKHAND_ENCRYPTION_KEY}
+    volumes:
+      - /var/run/docker.sock:/var/run/docker.sock
+      - dockhand_data:/app/data
+    networks:
+      - dozzle-net
+
+  # --- Homepage Dashboard ---
+  homepage:
+    image: ghcr.io/gethomepage/homepage:latest
+    container_name: monitoring-homepage
+    environment:
+      HOMEPAGE_ALLOWED_HOSTS: localhost:3001,127.0.0.1:3001,homepage,monitoring-homepage
+    restart: unless-stopped
+    ports:
+      - "3001:3000"
+    volumes:
+      - /var/run/docker.sock:/var/run/docker.sock:ro
+      - ./homepage:/app/config
     networks:
       - dozzle-net
 
 volumes:
   redisinsight_data:
+  dockhand_data:
 
 networks:
   dozzle-net:

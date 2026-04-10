@@ -18,9 +18,3 @@
     format:
       timeStyle: short
       dateStyle: short
-- widget:
-  type: dockhand
-  url: http://localhost:3001
-  environment: local # optional: name or id; aggregates all when omitted
-  username: your-user # required for local auth
-  password: your-pass # required for local auth

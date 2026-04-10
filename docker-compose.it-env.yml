@@ -1,4 +1,5 @@
 services:
+  # --- Simulate IT environment containers ---
   # Dozzle agent - exposes this host's containers to the main Dozzle UI
   dozzle-agent-it:
     image: amir20/dozzle:latest
@@ -11,22 +12,30 @@ services:
       - /var/run/docker.sock:/var/run/docker.sock
     networks:
       - dozzle-net
- 
-  # --- Simulate IT environment containers ---
-  nginx:
-    image: nginx:alpine
-    container_name: it-nginx
+
+  # Dockhand Hawser agent — connects this host to the Dockhand UI
+  # Generate a token in Dockhand UI: Settings > Environments > Add > Hawser > copy token
+  hawser-it:
+    image: ghcr.io/finsys/hawser:latest
+    container_name: hawser-it
     restart: unless-stopped
+    ports:
+      - 2367:2376
+    volumes:
+      - /var/run/docker.sock:/var/run/docker.sock:ro
+    environment:
+      - DOCKHAND_SERVER_URL=http://monitoring-dockhand:3002
+      - DOCKHAND_TOKEN=${HAWSER_TOKEN_IT}
     networks:
       - dozzle-net
- 
+
   redis:
     image: redis:alpine
     container_name: it-redis
     restart: unless-stopped
     networks:
       - dozzle-net
- 
+
   mongodb:
     image: mongo:7
     container_name: it-mongodb
@@ -34,16 +43,28 @@ services:
     ports:
       - "27017:27017"
     environment:
-      - MONGO_INITDB_ROOT_USERNAME=admin
-      - MONGO_INITDB_ROOT_PASSWORD=secret
+      - MONGO_INITDB_ROOT_USERNAME=${MONGO_ROOT_USERNAME}
+      - MONGO_INITDB_ROOT_PASSWORD=${MONGO_ROOT_PASSWORD}
       - MONGO_INITDB_DATABASE=itdb
     volumes:
       - it_mongo_data:/data/db
     networks:
       - dozzle-net
+  grafana:
+    image: grafana/grafana:latest
+    container_name: grafana
+    ports:
+      - "30010:3000"
+    environment:
+      GF_SECURITY_ADMIN_USER: admin
+      GF_SECURITY_ADMIN_PASSWORD: admin123456
+    volumes:
+      - grafana_data:/var/lib/grafana
+    restart: unless-stopped
 volumes:
   it_mongo_data:
- 
+  grafana_data:
+
 networks:
   dozzle-net:
     name: dozzle-net

@@ -285,3 +285,670 @@
 [2026-04-10T09:10:51.285Z] info: widgets.yaml was copied to the config folder
 [2026-04-10T09:10:51.286Z] info: custom.css was copied to the config folder
 [2026-04-10T09:10:51.288Z] info: custom.js was copied to the config folder
+[2026-04-10T09:32:23.150Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T09:32:23.265Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T09:32:23.274Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T09:32:23.281Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T09:32:23.288Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T09:32:23.299Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T09:32:23.306Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T09:32:23.310Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T09:32:23.321Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T09:32:23.329Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T09:32:23.334Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T09:32:23.344Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T09:32:23.366Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T11:01:06.484Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T11:01:06.506Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T11:01:06.514Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T11:01:06.521Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T11:01:06.546Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T11:01:06.553Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T11:01:06.556Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T11:01:06.561Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T11:01:06.569Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T11:01:06.575Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T11:01:06.585Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T11:01:06.590Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T11:01:06.595Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T11:01:06.598Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T11:01:06.611Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T11:01:06.614Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T11:01:06.621Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T11:01:06.628Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T11:01:06.633Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T11:01:06.636Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T11:01:06.644Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T11:01:06.655Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T11:01:06.660Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T11:01:07.065Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T11:04:22.709Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T11:04:22.729Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T11:04:23.139Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T13:48:36.364Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T13:48:36.434Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T13:48:36.440Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T13:48:36.447Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T13:48:36.453Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T13:48:36.456Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T13:48:36.459Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T13:48:36.461Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T13:48:36.466Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T13:48:36.471Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T13:48:36.475Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T13:48:36.640Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T13:48:36.641Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T13:48:40.939Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:00:27.219Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:00:27.296Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:00:27.300Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:00:27.303Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:00:27.307Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:00:27.311Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:00:27.312Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:00:27.315Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:00:27.317Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:00:27.320Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:00:27.323Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:00:27.407Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:00:27.431Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:00:32.956Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:00:32.963Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:01:59.400Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:01:59.415Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:01:59.432Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:02:00.762Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:02:00.868Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:02:00.873Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:02:00.877Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:02:00.880Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:02:00.885Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:02:00.891Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:02:00.895Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:02:00.901Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:02:00.904Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:02:00.910Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:02:00.917Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:02:00.923Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:02:01.792Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:02:01.824Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:02:01.827Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:02:01.831Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:02:01.834Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:02:01.837Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:02:01.843Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:02:01.849Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:02:01.853Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:02:01.862Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:02:01.868Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:02:01.870Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:02:01.890Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:02:02.296Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:02:02.327Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:02:02.329Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:02:02.332Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:02:02.337Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:02:02.340Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:02:02.345Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:02:02.350Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:02:02.362Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:02:02.368Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:02:02.371Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:02:02.376Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:02:02.391Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:02:38.209Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:02:38.217Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:02:38.223Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:03:12.240Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:03:12.269Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:05:03.835Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:05:03.844Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:05:05.147Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:05:05.249Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:05:05.253Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:05:05.256Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:05:05.261Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:05:05.265Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:05:05.270Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:05:05.273Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:05:05.278Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:05:05.279Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:05:05.283Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:05:05.287Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:05:05.294Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:05:05.842Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:05:05.870Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:05:05.873Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:05:05.876Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:05:05.881Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:05:05.884Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:05:05.888Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:05:05.894Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:05:05.896Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:05:05.897Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:05:05.898Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:05:05.901Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:05:05.925Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:05:06.265Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:05:06.295Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:05:06.298Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:05:06.302Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:05:06.305Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:05:06.307Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:05:06.311Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:05:06.317Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:05:06.325Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:05:06.339Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:05:06.343Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:05:06.348Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:05:06.352Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:05:06.526Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:05:06.549Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:05:06.552Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:05:06.555Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:05:06.559Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:05:06.562Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:05:06.565Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:05:06.570Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:05:06.576Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:05:06.578Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:05:06.580Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:05:06.586Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:05:06.598Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:05:06.694Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:05:06.715Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:05:06.717Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:05:06.719Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:05:06.721Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:05:06.723Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:05:06.728Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:05:06.735Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:05:06.739Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:05:06.744Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:05:06.751Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:05:06.754Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:05:06.764Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:05:06.913Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:05:06.937Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:05:06.939Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:05:06.942Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:05:06.945Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:05:06.947Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:05:06.950Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:05:06.957Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:05:06.962Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:05:06.974Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:05:06.977Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:05:06.979Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:05:06.982Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:05:07.113Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:05:07.136Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:05:07.139Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:05:07.142Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:05:07.145Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:05:07.147Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:05:07.155Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:05:07.161Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:05:07.176Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:05:07.181Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:05:07.185Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:05:07.187Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:05:07.197Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:05:07.372Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:05:07.400Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:05:07.403Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:05:07.406Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:05:07.410Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:05:07.412Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:05:07.418Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:05:07.433Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:05:07.438Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:05:07.440Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:05:07.447Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:05:07.450Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:05:07.461Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:05:07.810Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:05:07.840Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:05:07.843Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:05:07.846Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:05:07.848Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:05:07.851Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:05:07.855Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:05:07.861Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:05:07.868Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:05:07.879Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:05:07.888Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:05:07.892Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:05:07.897Z] error: Host validation failed for: localhost:3001. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-04-10T14:51:21.685Z] error: Failed to load services.yaml, please check for errors
+[2026-04-10T14:51:21.685Z] error: TypeError: Cannot read properties of null (reading 'forEach')
+[2026-04-10T14:51:21.696Z] error: Failed to load services.yaml, please check for errors
+[2026-04-10T14:51:21.696Z] error: TypeError: Cannot read properties of null (reading 'forEach')
+[2026-04-10T14:51:21.859Z] error: Failed to load services.yaml, please check for errors
+[2026-04-10T14:51:21.859Z] error: TypeError: Cannot read properties of null (reading 'forEach')
+[2026-04-10T14:51:27.400Z] error: Failed to load services.yaml, please check for errors
+[2026-04-10T14:51:27.400Z] error: TypeError: Cannot read properties of null (reading 'forEach')
+[2026-04-10T14:51:39.576Z] error: Failed to load services.yaml, please check for errors
+[2026-04-10T14:51:39.577Z] error: TypeError: Cannot read properties of null (reading 'forEach')
+[2026-04-10T14:51:40.973Z] error: Failed to load services.yaml, please check for errors
+[2026-04-10T14:51:40.973Z] error: TypeError: Cannot read properties of null (reading 'forEach')
+[2026-04-10T14:51:41.535Z] error: Failed to load services.yaml, please check for errors
+[2026-04-10T14:51:41.535Z] error: TypeError: Cannot read properties of null (reading 'forEach')
+[2026-04-10T14:51:42.049Z] error: Failed to load services.yaml, please check for errors
+[2026-04-10T14:51:42.050Z] error: TypeError: Cannot read properties of null (reading 'forEach')
+[2026-04-10T14:51:42.499Z] error: Failed to load services.yaml, please check for errors
+[2026-04-10T14:51:42.500Z] error: TypeError: Cannot read properties of null (reading 'forEach')
+[2026-04-10T14:51:43.048Z] error: Failed to load services.yaml, please check for errors
+[2026-04-10T14:51:43.048Z] error: TypeError: Cannot read properties of null (reading 'forEach')
+[2026-04-10T14:51:43.532Z] error: Failed to load services.yaml, please check for errors
+[2026-04-10T14:51:43.532Z] error: TypeError: Cannot read properties of null (reading 'forEach')
+[2026-04-10T14:51:48.562Z] error: Failed to load services.yaml, please check for errors
+[2026-04-10T14:51:48.562Z] error: TypeError: Cannot read properties of null (reading 'forEach')
+[2026-04-10T14:51:49.962Z] error: Failed to load services.yaml, please check for errors
+[2026-04-10T14:51:49.962Z] error: TypeError: Cannot read properties of null (reading 'forEach')
+[2026-04-10T14:51:50.477Z] error: Failed to load services.yaml, please check for errors
+[2026-04-10T14:51:50.477Z] error: TypeError: Cannot read properties of null (reading 'forEach')
+[2026-04-10T14:52:09.344Z] error: Failed to load services.yaml, please check for errors
+[2026-04-10T14:52:09.344Z] error: TypeError: Cannot read properties of null (reading 'forEach')
+[2026-04-10T14:52:11.241Z] error: Failed to load services.yaml, please check for errors
+[2026-04-10T14:52:11.241Z] error: TypeError: Cannot read properties of null (reading 'forEach')
+[2026-04-10T14:52:11.851Z] error: Failed to load services.yaml, please check for errors
+[2026-04-10T14:52:11.851Z] error: TypeError: Cannot read properties of null (reading 'forEach')
+[2026-04-10T14:52:27.512Z] error: Failed to load services.yaml, please check for errors
+[2026-04-10T14:52:27.512Z] error: TypeError: Cannot read properties of null (reading 'forEach')
+[2026-04-10T14:53:32.014Z] error: Failed to load services.yaml, please check for errors
+[2026-04-10T14:53:32.014Z] error: TypeError: Cannot read properties of null (reading 'forEach')
+[2026-04-10T14:53:33.454Z] error: Failed to load services.yaml, please check for errors
+[2026-04-10T14:53:33.454Z] error: TypeError: Cannot read properties of null (reading 'forEach')
+[2026-04-10T14:53:34.168Z] error: Failed to load services.yaml, please check for errors
+[2026-04-10T14:53:34.168Z] error: TypeError: Cannot read properties of null (reading 'forEach')
+[2026-04-10T14:53:52.237Z] error: Failed to load services.yaml, please check for errors
+[2026-04-10T14:53:52.237Z] error: TypeError: Cannot read properties of null (reading 'forEach')
+[2026-04-10T14:53:52.259Z] error: Failed to load services.yaml, please check for errors
+[2026-04-10T14:53:52.259Z] error: TypeError: Cannot read properties of null (reading 'forEach')
+[2026-04-10T14:53:52.364Z] error: Failed to load services.yaml, please check for errors
+[2026-04-10T14:53:52.364Z] error: TypeError: Cannot read properties of null (reading 'forEach')
+[2026-04-10T14:53:52.945Z] error: Failed to load services.yaml, please check for errors
+[2026-04-10T14:53:52.945Z] error: TypeError: Cannot read properties of null (reading 'forEach')
+[2026-04-10T14:53:53.594Z] error: Failed to load services.yaml, please check for errors
+[2026-04-10T14:53:53.594Z] error: TypeError: Cannot read properties of null (reading 'forEach')
+[2026-04-10T14:53:54.051Z] error: Failed to load services.yaml, please check for errors
+[2026-04-10T14:53:54.051Z] error: TypeError: Cannot read properties of null (reading 'forEach')
+[2026-04-10T14:53:54.183Z] error: Failed to load services.yaml, please check for errors
+[2026-04-10T14:53:54.183Z] error: TypeError: Cannot read properties of null (reading 'forEach')
+[2026-04-10T14:53:54.332Z] error: Failed to load services.yaml, please check for errors
+[2026-04-10T14:53:54.332Z] error: TypeError: Cannot read properties of null (reading 'forEach')
+[2026-04-10T14:54:28.080Z] error: Failed to load services.yaml, please check for errors
+[2026-04-10T14:54:28.080Z] error: TypeError: Cannot read properties of null (reading 'forEach')
+[2026-04-10T14:55:35.662Z] error: Failed to load services.yaml, please check for errors
+[2026-04-10T14:55:35.662Z] error: TypeError: Cannot read properties of null (reading 'forEach')
+[2026-04-10T14:55:37.251Z] error: Failed to load services.yaml, please check for errors
+[2026-04-10T14:55:37.251Z] error: TypeError: Cannot read properties of null (reading 'forEach')
+[2026-04-10T14:55:37.812Z] error: Failed to load services.yaml, please check for errors
+[2026-04-10T14:55:37.812Z] error: TypeError: Cannot read properties of null (reading 'forEach')
+[2026-04-10T14:55:38.230Z] error: Failed to load services.yaml, please check for errors
+[2026-04-10T14:55:38.230Z] error: TypeError: Cannot read properties of null (reading 'forEach')
+[2026-04-10T14:55:46.149Z] error: Failed to load services.yaml, please check for errors
+[2026-04-10T14:55:46.149Z] error: TypeError: Cannot read properties of null (reading 'forEach')
+[2026-04-10T14:56:13.048Z] error: Failed to load services.yaml, please check for errors
+[2026-04-10T14:56:13.048Z] error: TypeError: Cannot read properties of null (reading 'forEach')
+[2026-04-10T14:56:13.059Z] error: Failed to load services.yaml, please check for errors
+[2026-04-10T14:56:13.059Z] error: TypeError: Cannot read properties of null (reading 'forEach')
+[2026-04-10T14:56:13.213Z] error: Failed to load services.yaml, please check for errors
+[2026-04-10T14:56:13.213Z] error: TypeError: Cannot read properties of null (reading 'forEach')
+[2026-04-10T14:56:14.224Z] error: Failed to load services.yaml, please check for errors
+[2026-04-10T14:56:14.224Z] error: TypeError: Cannot read properties of null (reading 'forEach')
+[2026-04-10T14:56:14.738Z] error: Failed to load services.yaml, please check for errors
+[2026-04-10T14:56:14.738Z] error: TypeError: Cannot read properties of null (reading 'forEach')
+[2026-04-10T14:56:21.262Z] error: <httpProxy> Error calling http://grafana:3000/api/admin/stats...
+[2026-04-10T14:56:21.265Z] error: <httpProxy> [
+  500,
+  Error: queryAaaa ENOTFOUND grafana
+      at ignore-listed frames {
+    errno: undefined,
+    code: 'ENOTFOUND',
+    syscall: 'queryAaaa',
+    hostname: 'grafana'
+  }
+]
+[2026-04-10T14:56:21.265Z] error: <httpProxy> Error calling http://grafana:3000/api/alertmanager/grafana/api/v2/alerts...
+[2026-04-10T14:56:21.265Z] error: <httpProxy> [
+  500,
+  Error: queryAaaa ENOTFOUND grafana
+      at ignore-listed frames {
+    errno: undefined,
+    code: 'ENOTFOUND',
+    syscall: 'queryAaaa',
+    hostname: 'grafana'
+  }
+]
+[2026-04-10T14:56:26.791Z] error: <httpProxy> Error calling http://grafana:3000/api/admin/stats...
+[2026-04-10T14:56:26.791Z] error: <httpProxy> [
+  500,
+  Error: queryAaaa ENOTFOUND grafana
+      at ignore-listed frames {
+    errno: undefined,
+    code: 'ENOTFOUND',
+    syscall: 'queryAaaa',
+    hostname: 'grafana'
+  }
+]
+[2026-04-10T14:56:26.791Z] error: <httpProxy> Error calling http://grafana:3000/api/alertmanager/grafana/api/v2/alerts...
+[2026-04-10T14:56:26.791Z] error: <httpProxy> [
+  500,
+  Error: queryAaaa ENOTFOUND grafana
+      at ignore-listed frames {
+    errno: undefined,
+    code: 'ENOTFOUND',
+    syscall: 'queryAaaa',
+    hostname: 'grafana'
+  }
+]
+[2026-04-10T14:56:36.679Z] error: <httpProxy> Error calling http://grafana:3000/api/admin/stats...
+[2026-04-10T14:56:36.680Z] error: <httpProxy> [
+  500,
+  Error: queryAaaa ENOTFOUND grafana
+      at ignore-listed frames {
+    errno: undefined,
+    code: 'ENOTFOUND',
+    syscall: 'queryAaaa',
+    hostname: 'grafana'
+  }
+]
+[2026-04-10T14:56:36.680Z] error: <httpProxy> Error calling http://grafana:3000/api/alertmanager/grafana/api/v2/alerts...
+[2026-04-10T14:56:36.680Z] error: <httpProxy> [
+  500,
+  Error: queryAaaa ENOTFOUND grafana
+      at ignore-listed frames {
+    errno: undefined,
+    code: 'ENOTFOUND',
+    syscall: 'queryAaaa',
+    hostname: 'grafana'
+  }
+]
+[2026-04-10T14:57:20.760Z] error: <httpProxy> Error calling http://grafana:3000/api/admin/stats...
+[2026-04-10T14:57:20.760Z] error: <httpProxy> [
+  500,
+  Error: queryAaaa ENOTFOUND grafana
+      at ignore-listed frames {
+    errno: undefined,
+    code: 'ENOTFOUND',
+    syscall: 'queryAaaa',
+    hostname: 'grafana'
+  }
+]
+[2026-04-10T14:57:20.761Z] error: <httpProxy> Error calling http://grafana:3000/api/alertmanager/grafana/api/v2/alerts...
+[2026-04-10T14:57:20.761Z] error: <httpProxy> [
+  500,
+  Error: queryAaaa ENOTFOUND grafana
+      at ignore-listed frames {
+    errno: undefined,
+    code: 'ENOTFOUND',
+    syscall: 'queryAaaa',
+    hostname: 'grafana'
+  }
+]
+[2026-04-10T14:57:26.681Z] error: <httpProxy> Error calling http://grafana:3000/api/admin/stats...
+[2026-04-10T14:57:26.681Z] error: <httpProxy> [
+  500,
+  Error: queryAaaa ENOTFOUND grafana
+      at ignore-listed frames {
+    errno: undefined,
+    code: 'ENOTFOUND',
+    syscall: 'queryAaaa',
+    hostname: 'grafana'
+  }
+]
+[2026-04-10T14:57:26.682Z] error: <httpProxy> Error calling http://grafana:3000/api/alertmanager/grafana/api/v2/alerts...
+[2026-04-10T14:57:26.682Z] error: <httpProxy> [
+  500,
+  Error: queryAaaa ENOTFOUND grafana
+      at ignore-listed frames {
+    errno: undefined,
+    code: 'ENOTFOUND',
+    syscall: 'queryAaaa',
+    hostname: 'grafana'
+  }
+]
+[2026-04-10T14:57:32.949Z] error: <httpProxy> Error calling http://grafana:3000/api/admin/stats...
+[2026-04-10T14:57:32.950Z] error: <httpProxy> [
+  500,
+  Error: queryAaaa ENOTFOUND grafana
+      at ignore-listed frames {
+    errno: undefined,
+    code: 'ENOTFOUND',
+    syscall: 'queryAaaa',
+    hostname: 'grafana'
+  }
+]
+[2026-04-10T14:57:32.953Z] error: <httpProxy> Error calling http://grafana:3000/api/alertmanager/grafana/api/v2/alerts...
+[2026-04-10T14:57:32.953Z] error: <httpProxy> [
+  500,
+  Error: queryAaaa ENOTFOUND grafana
+      at ignore-listed frames {
+    errno: undefined,
+    code: 'ENOTFOUND',
+    syscall: 'queryAaaa',
+    hostname: 'grafana'
+  }
+]
+[2026-04-10T14:57:46.341Z] error: <httpProxy> Error calling http://grafana:3000/api/alertmanager/grafana/api/v2/alerts...
+[2026-04-10T14:57:46.341Z] error: <httpProxy> [
+  500,
+  Error: queryAaaa ENOTFOUND grafana
+      at ignore-listed frames {
+    errno: undefined,
+    code: 'ENOTFOUND',
+    syscall: 'queryAaaa',
+    hostname: 'grafana'
+  }
+]
+[2026-04-10T14:57:46.341Z] error: <httpProxy> Error calling http://grafana:3000/api/admin/stats...
+[2026-04-10T14:57:46.341Z] error: <httpProxy> [
+  500,
+  Error: queryAaaa ENOTFOUND grafana
+      at ignore-listed frames {
+    errno: undefined,
+    code: 'ENOTFOUND',
+    syscall: 'queryAaaa',
+    hostname: 'grafana'
+  }
+]
+[2026-04-10T14:57:46.502Z] error: <httpProxy> Error calling http://grafana:3000/api/admin/stats...
+[2026-04-10T14:57:46.502Z] error: <httpProxy> [
+  500,
+  Error: queryAaaa ENOTFOUND grafana
+      at ignore-listed frames {
+    errno: undefined,
+    code: 'ENOTFOUND',
+    syscall: 'queryAaaa',
+    hostname: 'grafana'
+  }
+]
+[2026-04-10T14:57:46.508Z] error: <httpProxy> Error calling http://grafana:3000/api/alertmanager/grafana/api/v2/alerts...
+[2026-04-10T14:57:46.508Z] error: <httpProxy> [
+  500,
+  Error: queryAaaa ENOTFOUND grafana
+      at ignore-listed frames {
+    errno: undefined,
+    code: 'ENOTFOUND',
+    syscall: 'queryAaaa',
+    hostname: 'grafana'
+  }
+]
+[2026-04-10T14:57:47.598Z] error: <httpProxy> Error calling http://grafana:3000/api/alertmanager/grafana/api/v2/alerts...
+[2026-04-10T14:57:47.599Z] error: <httpProxy> [
+  500,
+  Error: queryAaaa ENOTFOUND grafana
+      at ignore-listed frames {
+    errno: undefined,
+    code: 'ENOTFOUND',
+    syscall: 'queryAaaa',
+    hostname: 'grafana'
+  }
+]
+[2026-04-10T14:57:47.599Z] error: <httpProxy> Error calling http://grafana:3000/api/admin/stats...
+[2026-04-10T14:57:47.599Z] error: <httpProxy> [
+  500,
+  Error: queryAaaa ENOTFOUND grafana
+      at ignore-listed frames {
+    errno: undefined,
+    code: 'ENOTFOUND',
+    syscall: 'queryAaaa',
+    hostname: 'grafana'
+  }
+]
+[2026-04-10T14:57:48.315Z] error: <httpProxy> Error calling http://grafana:3000/api/alertmanager/grafana/api/v2/alerts...
+[2026-04-10T14:57:48.315Z] error: <httpProxy> [
+  500,
+  Error: queryAaaa ENOTFOUND grafana
+      at ignore-listed frames {
+    errno: undefined,
+    code: 'ENOTFOUND',
+    syscall: 'queryAaaa',
+    hostname: 'grafana'
+  }
+]
+[2026-04-10T14:57:48.315Z] error: <httpProxy> Error calling http://grafana:3000/api/admin/stats...
+[2026-04-10T14:57:48.315Z] error: <httpProxy> [
+  500,
+  Error: queryAaaa ENOTFOUND grafana
+      at ignore-listed frames {
+    errno: undefined,
+    code: 'ENOTFOUND',
+    syscall: 'queryAaaa',
+    hostname: 'grafana'
+  }
+]
+[2026-04-10T14:57:48.785Z] error: <httpProxy> Error calling http://grafana:3000/api/admin/stats...
+[2026-04-10T14:57:48.785Z] error: <httpProxy> [
+  500,
+  Error: queryAaaa ENOTFOUND grafana
+      at ignore-listed frames {
+    errno: undefined,
+    code: 'ENOTFOUND',
+    syscall: 'queryAaaa',
+    hostname: 'grafana'
+  }
+]
+[2026-04-10T14:57:48.786Z] error: <httpProxy> Error calling http://grafana:3000/api/alertmanager/grafana/api/v2/alerts...
+[2026-04-10T14:57:48.787Z] error: <httpProxy> [
+  500,
+  Error: queryAaaa ENOTFOUND grafana
+      at ignore-listed frames {
+    errno: undefined,
+    code: 'ENOTFOUND',
+    syscall: 'queryAaaa',
+    hostname: 'grafana'
+  }
+]
+[2026-04-10T14:57:49.672Z] error: <httpProxy> Error calling http://grafana:3000/api/alertmanager/grafana/api/v2/alerts...
+[2026-04-10T14:57:49.672Z] error: <httpProxy> [
+  500,
+  Error: queryAaaa ENOTFOUND grafana
+      at ignore-listed frames {
+    errno: undefined,
+    code: 'ENOTFOUND',
+    syscall: 'queryAaaa',
+    hostname: 'grafana'
+  }
+]
+[2026-04-10T14:57:49.674Z] error: <httpProxy> Error calling http://grafana:3000/api/admin/stats...
+[2026-04-10T14:57:49.675Z] error: <httpProxy> [
+  500,
+  Error: queryAaaa ENOTFOUND grafana
+      at ignore-listed frames {
+    errno: undefined,
+    code: 'ENOTFOUND',
+    syscall: 'queryAaaa',
+    hostname: 'grafana'
+  }
+]
+[2026-04-10T14:57:50.334Z] error: <httpProxy> Error calling http://grafana:3000/api/admin/stats...
+[2026-04-10T14:57:50.334Z] error: <httpProxy> [
+  500,
+  Error: queryAaaa ENOTFOUND grafana
+      at ignore-listed frames {
+    errno: undefined,
+    code: 'ENOTFOUND',
+    syscall: 'queryAaaa',
+    hostname: 'grafana'
+  }
+]
+[2026-04-10T14:57:50.334Z] error: <httpProxy> Error calling http://grafana:3000/api/alertmanager/grafana/api/v2/alerts...
+[2026-04-10T14:57:50.334Z] error: <httpProxy> [
+  500,
+  Error: queryAaaa ENOTFOUND grafana
+      at ignore-listed frames {
+    errno: undefined,
+    code: 'ENOTFOUND',
+    syscall: 'queryAaaa',
+    hostname: 'grafana'
+  }
+]
+[2026-04-10T14:57:51.477Z] error: <httpProxy> Error calling http://grafana:3000/api/alertmanager/grafana/api/v2/alerts...
+[2026-04-10T14:57:51.477Z] error: <httpProxy> [
+  500,
+  Error: queryAaaa ENOTFOUND grafana
+      at ignore-listed frames {
+    errno: undefined,
+    code: 'ENOTFOUND',
+    syscall: 'queryAaaa',
+    hostname: 'grafana'
+  }
+]
+[2026-04-10T14:57:51.485Z] error: <httpProxy> Error calling http://grafana:3000/api/admin/stats...
+[2026-04-10T14:57:51.485Z] error: <httpProxy> [
+  500,
+  Error: queryAaaa ENOTFOUND grafana
+      at ignore-listed frames {
+    errno: undefined,
+    code: 'ENOTFOUND',
+    syscall: 'queryAaaa',
+    hostname: 'grafana'
+  }
+]
+[2026-04-10T14:57:54.059Z] error: <httpProxy> Error calling http://grafana:3000/api/admin/stats...
+[2026-04-10T14:57:54.059Z] error: <httpProxy> [
+  500,
+  Error: queryAaaa ENOTFOUND grafana
+      at ignore-listed frames {
+    errno: undefined,
+    code: 'ENOTFOUND',
+    syscall: 'queryAaaa',
+    hostname: 'grafana'
+  }
+]
+[2026-04-10T14:57:54.061Z] error: <httpProxy> Error calling http://grafana:3000/api/alertmanager/grafana/api/v2/alerts...
+[2026-04-10T14:57:54.062Z] error: <httpProxy> [
+  500,
+  Error: queryAaaa ENOTFOUND grafana
+      at ignore-listed frames {
+    errno: undefined,
+    code: 'ENOTFOUND',
+    syscall: 'queryAaaa',
+    hostname: 'grafana'
+  }
+]
+[2026-04-10T14:58:21.686Z] error: <httpProxy> Error calling http://grafana:3000/api/alertmanager/grafana/api/v2/alerts...
+[2026-04-10T14:58:21.687Z] error: <httpProxy> [
+  500,
+  Error: queryAaaa ENOTFOUND grafana
+      at ignore-listed frames {
+    errno: undefined,
+    code: 'ENOTFOUND',
+    syscall: 'queryAaaa',
+    hostname: 'grafana'
+  }
+]
+[2026-04-10T14:58:21.687Z] error: <httpProxy> Error calling http://grafana:3000/api/admin/stats...
+[2026-04-10T14:58:21.687Z] error: <httpProxy> [
+  500,
+  Error: queryAaaa ENOTFOUND grafana
+      at ignore-listed frames {
+    errno: undefined,
+    code: 'ENOTFOUND',
+    syscall: 'queryAaaa',
+    hostname: 'grafana'
+  }
+]
