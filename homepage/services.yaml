@@ -11,7 +11,7 @@
 
     - RedisInsight:
         href: http://localhost:5540
-        description: Redis GUI — connect to it-redis:6379 or app-redis:6379
+        description: Redis GUI
         icon: redis.png
         container: monitoring-redisinsight
 
