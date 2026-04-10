@@ -1,0 +1,71 @@
+---
+# ─────────────────────────────────────────
+#  MONITORING
+# ─────────────────────────────────────────
+- Monitoring:
+    - Dozzle:
+        href: http://localhost:8080
+        description: Container logs & stats (all hosts)
+        icon: dozzle.png
+        container: dozzle-main
+
+    - RedisInsight:
+        href: http://localhost:5540
+        description: Redis GUI — connect to it-redis:6379 or app-redis:6379
+        icon: redis.png
+        container: monitoring-redisinsight
+
+    - Mongo Express:
+        href: http://localhost:8081
+        description: MongoDB GUI — IT & App databases
+        icon: mongodb.png
+        container: monitoring-mongo-express
+
+# ─────────────────────────────────────────
+#  IT ENVIRONMENT
+# ─────────────────────────────────────────
+- IT Environment:
+    - Nginx (IT):
+        href: http://localhost:80
+        description: IT reverse proxy / web server
+        icon: nginx.png
+        container: it-nginx
+
+    - Redis (IT):
+        href: http://localhost:5540
+        description: Open in RedisInsight → add it-redis:6379
+        icon: redis.png
+        container: it-redis
+
+    - MongoDB (IT):
+        href: http://localhost:8081
+        description: Mongo Express → itdb
+        icon: mongodb.png
+        container: it-mongodb
+
+# ─────────────────────────────────────────
+#  APP ENVIRONMENT
+# ─────────────────────────────────────────
+- App Environment:
+    - App API:
+        href: http://localhost:3000
+        description: Node.js application API
+        icon: nodejs.png
+        container: app-api
+
+    - PostgreSQL (App):
+        description: Internal only — port 5432
+        icon: postgresql.png
+        container: app-postgres
+
+    - Redis (App):
+        href: http://localhost:5540
+        description: Open in RedisInsight → add app-redis:6379
+        icon: redis.png
+        container: app-redis
+
+    - MongoDB (App):
+        href: http://localhost:8081
+        description: Mongo Express → appdb
+        icon: mongodb.png
+        container: app-mongodb

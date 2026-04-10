@@ -1,0 +1,15 @@
+title: My Infrastructure Dashboard
+description: Docker Services Overview
+language: en
+color: slate
+headerStyle: boxed
+layout:
+  Monitoring:
+    style: row
+    columns: 4
+  IT Environment:
+    style: row
+    columns: 4
+  App Environment:
+    style: row
+    columns: 4
