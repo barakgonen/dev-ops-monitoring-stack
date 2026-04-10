@@ -1,0 +1,50 @@
+services:
+  # Dozzle agent - exposes this host's containers to the main Dozzle UI
+  dozzle-agent-it:
+    image: amir20/dozzle:latest
+    container_name: dozzle-agent-it
+    restart: unless-stopped
+    command: agent
+    ports:
+      - "7007:7007"
+    volumes:
+      - /var/run/docker.sock:/var/run/docker.sock
+    networks:
+      - dozzle-net
+ 
+  # --- Simulate IT environment containers ---
+  nginx:
+    image: nginx:alpine
+    container_name: it-nginx
+    restart: unless-stopped
+    networks:
+      - dozzle-net
+ 
+  redis:
+    image: redis:alpine
+    container_name: it-redis
+    restart: unless-stopped
+    networks:
+      - dozzle-net
+ 
+  mongodb:
+    image: mongo:7
+    container_name: it-mongodb
+    restart: unless-stopped
+    ports:
+      - "27017:27017"
+    environment:
+      - MONGO_INITDB_ROOT_USERNAME=admin
+      - MONGO_INITDB_ROOT_PASSWORD=secret
+      - MONGO_INITDB_DATABASE=itdb
+    volumes:
+      - it_mongo_data:/data/db
+    networks:
+      - dozzle-net
+volumes:
+  it_mongo_data:
+ 
+networks:
+  dozzle-net:
+    name: dozzle-net
+    external: true

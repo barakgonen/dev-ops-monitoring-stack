@@ -1,0 +1,63 @@
+services:
+  # Dozzle agent - exposes this host's containers to the main Dozzle UI
+  dozzle-agent-app:
+    image: amir20/dozzle:latest
+    container_name: dozzle-agent-app
+    restart: unless-stopped
+    command: agent
+    ports:
+      - "7008:7007"
+    volumes:
+      - /var/run/docker.sock:/var/run/docker.sock
+    networks:
+      - dozzle-net
+ 
+  # --- Simulate App environment containers ---
+  app-api:
+    image: node:20-alpine
+    container_name: app-api
+    restart: unless-stopped
+    command: sh -c "while true; do echo '[API] Handling request...'; sleep 3; done"
+    networks:
+      - dozzle-net
+ 
+  redisinsight:
+    image: redis/redisinsight:latest
+    container_name: app-redisinsight
+    restart: unless-stopped
+    ports:
+      - "5540:5540"
+    volumes:
+      - app_redisinsight_data:/data
+    depends_on:
+      - redis
+    networks:
+      - dozzle-net
+ 
+  # --- MongoDB + mongo-express viewer ---
+ 
+  mongo-express:
+    image: mongo-express:latest
+    container_name: app-mongo-express
+    restart: unless-stopped
+    ports:
+      - "8081:8081"
+    environment:
+      - ME_CONFIG_MONGODB_ADMINUSERNAME=admin
+      - ME_CONFIG_MONGODB_ADMINPASSWORD=secret
+      - ME_CONFIG_MONGODB_URL=mongodb://admin:secret@app-mongodb:27017/
+      - ME_CONFIG_BASICAUTH=false
+    depends_on:
+      - mongodb
+    networks:
+      - dozzle-net
+ 
+volumes:
+  app_redis_data:
+  app_redisinsight_data:
+  app_mongo_data:
+ 
+networks:
+  dozzle-net:
+    name: dozzle-net
+    external: true
