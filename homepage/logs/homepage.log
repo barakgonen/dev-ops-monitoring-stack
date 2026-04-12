@@ -952,3 +952,267 @@
     hostname: 'grafana'
   }
 ]
+[2026-04-10T14:59:50.095Z] error: <httpProxy> Error calling http://grafana:3000/api/admin/stats...
+[2026-04-10T14:59:50.095Z] error: <httpProxy> [
+  500,
+  Error: queryAaaa ENOTFOUND grafana
+      at ignore-listed frames {
+    errno: undefined,
+    code: 'ENOTFOUND',
+    syscall: 'queryAaaa',
+    hostname: 'grafana'
+  }
+]
+[2026-04-10T14:59:50.096Z] error: <httpProxy> Error calling http://grafana:3000/api/alertmanager/grafana/api/v2/alerts...
+[2026-04-10T14:59:50.096Z] error: <httpProxy> [
+  500,
+  Error: queryAaaa ENOTFOUND grafana
+      at ignore-listed frames {
+    errno: undefined,
+    code: 'ENOTFOUND',
+    syscall: 'queryAaaa',
+    hostname: 'grafana'
+  }
+]
+[2026-04-10T15:00:13.306Z] error: <httpProxy> Error calling http://grafana:3000/api/alertmanager/grafana/api/v2/alerts...
+[2026-04-10T15:00:13.307Z] error: <httpProxy> [
+  500,
+  Error: queryAaaa ENOTFOUND grafana
+      at ignore-listed frames {
+    errno: undefined,
+    code: 'ENOTFOUND',
+    syscall: 'queryAaaa',
+    hostname: 'grafana'
+  }
+]
+[2026-04-10T15:00:13.316Z] error: <httpProxy> Error calling http://grafana:3000/api/admin/stats...
+[2026-04-10T15:00:13.316Z] error: <httpProxy> [
+  500,
+  Error: queryAaaa ENOTFOUND grafana
+      at ignore-listed frames {
+    errno: undefined,
+    code: 'ENOTFOUND',
+    syscall: 'queryAaaa',
+    hostname: 'grafana'
+  }
+]
+[2026-04-10T15:00:13.540Z] error: <httpProxy> Error calling http://grafana:3000/api/admin/stats...
+[2026-04-10T15:00:13.540Z] error: <httpProxy> [
+  500,
+  Error: queryAaaa ENOTFOUND grafana
+      at ignore-listed frames {
+    errno: undefined,
+    code: 'ENOTFOUND',
+    syscall: 'queryAaaa',
+    hostname: 'grafana'
+  }
+]
+[2026-04-10T15:00:13.541Z] error: <httpProxy> Error calling http://grafana:3000/api/alertmanager/grafana/api/v2/alerts...
+[2026-04-10T15:00:13.541Z] error: <httpProxy> [
+  500,
+  Error: queryAaaa ENOTFOUND grafana
+      at ignore-listed frames {
+    errno: undefined,
+    code: 'ENOTFOUND',
+    syscall: 'queryAaaa',
+    hostname: 'grafana'
+  }
+]
+[2026-04-10T15:01:08.932Z] error: <httpProxy> Error calling http://grafana:3000/api/alertmanager/grafana/api/v2/alerts...
+[2026-04-10T15:01:08.932Z] error: <httpProxy> [
+  500,
+  Error: queryAaaa ENOTFOUND grafana
+      at ignore-listed frames {
+    errno: undefined,
+    code: 'ENOTFOUND',
+    syscall: 'queryAaaa',
+    hostname: 'grafana'
+  }
+]
+[2026-04-10T15:01:08.937Z] error: <httpProxy> Error calling http://grafana:3000/api/admin/stats...
+[2026-04-10T15:01:08.937Z] error: <httpProxy> [
+  500,
+  Error: queryAaaa ENOTFOUND grafana
+      at ignore-listed frames {
+    errno: undefined,
+    code: 'ENOTFOUND',
+    syscall: 'queryAaaa',
+    hostname: 'grafana'
+  }
+]
+[2026-04-10T15:02:58.869Z] error: <httpProxy> Error calling http://grafana:3000/api/admin/stats...
+[2026-04-10T15:02:58.870Z] error: <httpProxy> [
+  500,
+  Error: queryAaaa ENOTFOUND grafana
+      at ignore-listed frames {
+    errno: undefined,
+    code: 'ENOTFOUND',
+    syscall: 'queryAaaa',
+    hostname: 'grafana'
+  }
+]
+[2026-04-10T15:02:58.872Z] error: <httpProxy> Error calling http://grafana:3000/api/alertmanager/grafana/api/v2/alerts...
+[2026-04-10T15:02:58.872Z] error: <httpProxy> [
+  500,
+  Error: queryAaaa ENOTFOUND grafana
+      at ignore-listed frames {
+    errno: undefined,
+    code: 'ENOTFOUND',
+    syscall: 'queryAaaa',
+    hostname: 'grafana'
+  }
+]
+[2026-04-10T15:04:25.687Z] error: <httpProxy> Error calling http://grafana:3000/api/alertmanager/grafana/api/v2/alerts...
+[2026-04-10T15:04:25.687Z] error: <httpProxy> [
+  500,
+  Error: queryAaaa ENOTFOUND grafana
+      at ignore-listed frames {
+    errno: undefined,
+    code: 'ENOTFOUND',
+    syscall: 'queryAaaa',
+    hostname: 'grafana'
+  }
+]
+[2026-04-10T15:04:25.687Z] error: <httpProxy> Error calling http://grafana:3000/api/admin/stats...
+[2026-04-10T15:04:25.688Z] error: <httpProxy> [
+  500,
+  Error: queryAaaa ENOTFOUND grafana
+      at ignore-listed frames {
+    errno: undefined,
+    code: 'ENOTFOUND',
+    syscall: 'queryAaaa',
+    hostname: 'grafana'
+  }
+]
+[2026-04-10T15:06:52.382Z] error: <httpProxy> Error calling http://grafana:3000/api/alertmanager/grafana/api/v2/alerts...
+[2026-04-10T15:06:52.382Z] error: <httpProxy> [
+  500,
+  Error: queryAaaa ENOTFOUND grafana
+      at ignore-listed frames {
+    errno: undefined,
+    code: 'ENOTFOUND',
+    syscall: 'queryAaaa',
+    hostname: 'grafana'
+  }
+]
+[2026-04-10T15:06:52.383Z] error: <httpProxy> Error calling http://grafana:3000/api/admin/stats...
+[2026-04-10T15:06:52.383Z] error: <httpProxy> [
+  500,
+  Error: queryAaaa ENOTFOUND grafana
+      at ignore-listed frames {
+    errno: undefined,
+    code: 'ENOTFOUND',
+    syscall: 'queryAaaa',
+    hostname: 'grafana'
+  }
+]
+[2026-04-10T15:07:16.332Z] error: <httpProxy> Error calling http://grafana:3000/api/alertmanager/grafana/api/v2/alerts...
+[2026-04-10T15:07:16.332Z] error: <httpProxy> [
+  500,
+  Error: queryAaaa ENOTFOUND grafana
+      at ignore-listed frames {
+    errno: undefined,
+    code: 'ENOTFOUND',
+    syscall: 'queryAaaa',
+    hostname: 'grafana'
+  }
+]
+[2026-04-10T15:07:16.334Z] error: <httpProxy> Error calling http://grafana:3000/api/admin/stats...
+[2026-04-10T15:07:16.334Z] error: <httpProxy> [
+  500,
+  Error: queryAaaa ENOTFOUND grafana
+      at ignore-listed frames {
+    errno: undefined,
+    code: 'ENOTFOUND',
+    syscall: 'queryAaaa',
+    hostname: 'grafana'
+  }
+]
+[2026-04-11T07:25:50.562Z] error: <httpProxy> Error calling http://grafana:3000/api/admin/stats...
+[2026-04-11T07:25:50.565Z] error: <httpProxy> [
+  500,
+  Error: queryAaaa ENOTFOUND grafana
+      at ignore-listed frames {
+    errno: undefined,
+    code: 'ENOTFOUND',
+    syscall: 'queryAaaa',
+    hostname: 'grafana'
+  }
+]
+[2026-04-11T07:25:50.566Z] error: <httpProxy> Error calling http://grafana:3000/api/alertmanager/grafana/api/v2/alerts...
+[2026-04-11T07:25:50.566Z] error: <httpProxy> [
+  500,
+  Error: queryAaaa ENOTFOUND grafana
+      at ignore-listed frames {
+    errno: undefined,
+    code: 'ENOTFOUND',
+    syscall: 'queryAaaa',
+    hostname: 'grafana'
+  }
+]
+[2026-04-11T07:25:50.899Z] error: <httpProxy> Error calling http://grafana:3000/api/admin/stats...
+[2026-04-11T07:25:50.899Z] error: <httpProxy> [
+  500,
+  Error: queryAaaa ENOTFOUND grafana
+      at ignore-listed frames {
+    errno: undefined,
+    code: 'ENOTFOUND',
+    syscall: 'queryAaaa',
+    hostname: 'grafana'
+  }
+]
+[2026-04-11T07:25:50.902Z] error: <httpProxy> Error calling http://grafana:3000/api/alertmanager/grafana/api/v2/alerts...
+[2026-04-11T07:25:50.905Z] error: <httpProxy> [
+  500,
+  Error: queryAaaa ENOTFOUND grafana
+      at ignore-listed frames {
+    errno: undefined,
+    code: 'ENOTFOUND',
+    syscall: 'queryAaaa',
+    hostname: 'grafana'
+  }
+]
+[2026-04-11T07:26:05.780Z] error: <httpProxy> Error calling http://grafana:3000/api/admin/stats...
+[2026-04-11T07:26:05.782Z] error: <httpProxy> [
+  500,
+  Error: queryAaaa ENOTFOUND grafana
+      at ignore-listed frames {
+    errno: undefined,
+    code: 'ENOTFOUND',
+    syscall: 'queryAaaa',
+    hostname: 'grafana'
+  }
+]
+[2026-04-11T07:26:05.786Z] error: <httpProxy> Error calling http://grafana:3000/api/alertmanager/grafana/api/v2/alerts...
+[2026-04-11T07:26:05.786Z] error: <httpProxy> [
+  500,
+  Error: queryAaaa ENOTFOUND grafana
+      at ignore-listed frames {
+    errno: undefined,
+    code: 'ENOTFOUND',
+    syscall: 'queryAaaa',
+    hostname: 'grafana'
+  }
+]
+[2026-04-11T07:26:13.468Z] error: <httpProxy> Error calling http://grafana:3000/api/alertmanager/grafana/api/v2/alerts...
+[2026-04-11T07:26:13.468Z] error: <httpProxy> [
+  500,
+  Error: queryAaaa ENOTFOUND grafana
+      at ignore-listed frames {
+    errno: undefined,
+    code: 'ENOTFOUND',
+    syscall: 'queryAaaa',
+    hostname: 'grafana'
+  }
+]
+[2026-04-11T07:26:13.473Z] error: <httpProxy> Error calling http://grafana:3000/api/admin/stats...
+[2026-04-11T07:26:13.474Z] error: <httpProxy> [
+  500,
+  Error: queryAaaa ENOTFOUND grafana
+      at ignore-listed frames {
+    errno: undefined,
+    code: 'ENOTFOUND',
+    syscall: 'queryAaaa',
+    hostname: 'grafana'
+  }
+]
